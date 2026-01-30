@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+.container {
+  display: block;
+  width: 100%;
+  padding-right: 15px;
+  padding-left: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.timeline {
+  width: 100%;
+  position: relative;
+  margin-top: 20px;
+}

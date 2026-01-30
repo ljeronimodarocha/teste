@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.timeline {
+  width: 100%;
+  position: relative;
+  margin-top: 20px;
+}
+
+.lane {
+  height: 40px;
+  position: relative;
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 5px;
+}
+
+.timeline-item {
+  z-index: 1;
+  position: absolute;
+  height: 30px;
+  background-color: #007bff;
+  color: white;
+  display: flex;
+  align-items: center;
+  padding: 0 5px;
+  box-sizing: border-box;
+  border-radius: 4px;
+  font-size: 12px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.date-axis {
+  position: relative;
+  height: 20px;
+  margin-top: 10px;
+  border-top: 1px solid #ccc;
+}
+
+.date-label {
+  position: absolute;
+  font-size: 10px;
+  color: #666;
+  top: 5px;
+  transform: translateX(-50%);
+}
+
+.vertical-line {
+  position: absolute;
+  top: 0;
+  bottom: 30px; /* Ajustar para cobrir as lanes, assumindo date-axis 30px */
+  width: 1px;
+  background-color: #ccc;
+}
