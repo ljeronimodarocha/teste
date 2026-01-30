@@ -1,17 +1,5 @@
 @import "tailwindcss";
 
-.container {
-  display: block;
-  width: 100%;
-  padding-right: 15px;
-  padding-left: 15px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-
-.timeline {
-  width: 100%;
-  position: relative;
-  margin-top: 20px;
+.group:hover {
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.25);
 }

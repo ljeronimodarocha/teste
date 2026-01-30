@@ -5,7 +5,7 @@ import Timeline from "./Timeline.js";
 
 function App() {
   return (
-    <div className="container">
+    <div className="">
       <h2>Timeline</h2>
       <Timeline items={timelineItems} />
     </div>
